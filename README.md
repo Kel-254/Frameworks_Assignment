@@ -29,12 +29,6 @@ pip install -r requirements.txt
 
 🚀 Running the Streamlit App
 
-Clone this repo:
-
-git clone https://github.com/your-username/Frameworks_Assignment.git
-cd Frameworks_Assignment
-
-
 Run the app:
 
 streamlit run app.py
